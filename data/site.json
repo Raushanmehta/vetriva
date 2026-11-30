@@ -247,6 +247,22 @@
                 "author": "Amit Verma",
                 "role": "PET PARENT",
                 "avatar": "/avatar-beagle.jpg"
+              },
+              {
+                "id": 4,
+                "rating": 5,
+                "content": "“Exceptional diagnostics and emergency care. When my golden retriever fell ill late evening, their team responded promptly and saved his life.”",
+                "author": "Ananya Sen",
+                "role": "DOG PARENT",
+                "avatar": "/avatar-dog1.jpg"
+              },
+              {
+                "id": 5,
+                "rating": 5,
+                "content": "“The most compassionate veterinary clinic in town. Transparent pricing, gentle treatment, and always follow up the next day to check on recovery.”",
+                "author": "Karan Malhotra",
+                "role": "PET PARENT",
+                "avatar": "/avatar-cat.jpg"
               }
             ]
           }
@@ -263,19 +279,19 @@
               "location": {
                 "title": "Our Location",
                 "lines": [
-                  "123, Pet Care Avenue,",
-                  "Green Valley, New Delhi – 110016"
+                  "3170 Rosewood Lane Unit 200,",
+                  "Beverly Hills, CA 90210"
                 ]
               },
               "call": {
                 "title": "Call Us",
-                "number": "+91 98765 43210",
-                "tel": "+919876543210"
+                "number": "+1 000000000",
+                "tel": "+1000000000"
               },
               "email": {
                 "title": "Email Us",
-                "address": "info@vetriva.com",
-                "mailto": "info@vetriva.com"
+                "address": "info@xyz.com",
+                "mailto": "info@xyz.com"
               },
               "hours": {
                 "title": "Working Hours",
@@ -308,7 +324,7 @@
               "height": 60
             },
             "tagline": "Comprehensive Pet Care, Grooming & Wellness Services",
-            "location": "New Delhi, India",
+            "location": "3170 Rosewood Lane Unit 200, Beverly Hills, CA 90210",
             "socialLinks": [
               { "platform": "Instagram", "href": "https://instagram.com" },
               { "platform": "Facebook", "href": "https://facebook.com" }
@@ -317,7 +333,15 @@
               "heading": "Are you ready to",
               "headingHighlight": "get started?"
             },
-            "copyright": "© 2026 VETRIVA. All Rights Reserved. Powerd by Lestow"
+            "contactInfo": {
+              "phone": "+1 000000000",
+              "phoneHref": "tel:+1000000000",
+              "email": "info@xyz.com",
+              "emailHref": "mailto:info@xyz.com",
+              "addressLine1": "3170 Rosewood Lane Unit 200,",
+              "addressLine2": "Beverly Hills, CA 90210"
+            },
+            "copyright": "© VETRIVA. All Rights Reserved. Powered by Lestow"
           }
         }
       }

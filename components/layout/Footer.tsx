@@ -133,7 +133,22 @@ export default function Footer() {
         <div className="max-w-[1330px] mx-auto flex items-center justify-center gap-4 sm:gap-8">
           <div className="hidden md:block flex-1 h-[1px] bg-white/20" />
           <p className="text-center tracking-wide text-white/90" suppressHydrationWarning>
-            {footer.copyright}
+            {typeof footer.copyright === "string" && footer.copyright.includes("Lestow") ? (
+              <>
+                {footer.copyright.replace(/Power(?:e)?d by Lestow\.?/i, "Powered by ")}
+                <a
+                  href="https://lestow.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-white hover:text-[#e75a24] underline-offset-2 hover:underline transition-colors"
+                >
+                  Lestow
+                </a>
+                .
+              </>
+            ) : (
+              footer.copyright
+            )}
           </p>
           <div className="hidden md:block flex-1 h-[1px] bg-white/20" />
         </div>
