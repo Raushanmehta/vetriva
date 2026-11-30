@@ -49,11 +49,31 @@
               "height": 50
             },
             "navItems": [
-              { "name": "Home", "href": "#home", "id": "home" },
-              { "name": "About Us", "href": "#about", "id": "about" },
-              { "name": "Services", "href": "#services", "id": "services" },
-              { "name": "Why Choose Us", "href": "#why-choose-us", "id": "why-choose-us" },
-              { "name": "Testimonials", "href": "#testimonials", "id": "testimonials" }
+              {
+                "name": "Home",
+                "href": "#home",
+                "id": "home"
+              },
+              {
+                "name": "About Us",
+                "href": "#about",
+                "id": "about"
+              },
+              {
+                "name": "Services",
+                "href": "#services",
+                "id": "services"
+              },
+              {
+                "name": "Why Choose Us",
+                "href": "#why-choose-us",
+                "id": "why-choose-us"
+              },
+              {
+                "name": "Testimonials",
+                "href": "#testimonials",
+                "id": "testimonials"
+              }
             ],
             "ctaButton": {
               "text": "Contact Us",
@@ -296,8 +316,14 @@
               "hours": {
                 "title": "Working Hours",
                 "schedule": [
-                  { "days": "Mon – Sat", "time": "9:00 AM – 7:00 PM" },
-                  { "days": "Sunday", "time": "10:00 AM – 5:00 PM" }
+                  {
+                    "days": "Mon – Sat",
+                    "time": "9:00 AM – 7:00 PM"
+                  },
+                  {
+                    "days": "Sunday",
+                    "time": "10:00 AM – 5:00 PM"
+                  }
                 ]
               }
             },
@@ -326,8 +352,14 @@
             "tagline": "Comprehensive Pet Care, Grooming & Wellness Services",
             "location": "3170 Rosewood Lane Unit 200, Beverly Hills, CA 90210",
             "socialLinks": [
-              { "platform": "Instagram", "href": "https://instagram.com" },
-              { "platform": "Facebook", "href": "https://facebook.com" }
+              {
+                "platform": "Instagram",
+                "href": "https://instagram.com"
+              },
+              {
+                "platform": "Facebook",
+                "href": "https://facebook.com"
+              }
             ],
             "cta": {
               "heading": "Are you ready to",
@@ -341,7 +373,7 @@
               "addressLine1": "3170 Rosewood Lane Unit 200,",
               "addressLine2": "Beverly Hills, CA 90210"
             },
-            "copyright": "© VETRIVA. All Rights Reserved. Powered by Lestow"
+            "copyright": "© 2026 VETRIVA. All Rights Reserved. Powered by Lestow"
           }
         }
       }
